@@ -10,6 +10,12 @@ Este repositorio es un experimento para aprender el flujo de Pull Requests con G
 4. Abrir un Pull Request
 5. Revisar y fusionar
 
+## Requisitos previos
+
+- Tener Git instalado
+- Tener una cuenta en GitHub
+- Tener el CLI de GitHub (`gh`) instalado y autenticado
+
 ## Autor
 
 Carlos Navarro
